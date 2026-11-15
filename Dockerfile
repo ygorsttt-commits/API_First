@@ -1,5 +1,5 @@
 # Imagem base: Python 3.12 em Linux enxuto
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # Aplica correções de segurança dos pacotes do sistema
 RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
